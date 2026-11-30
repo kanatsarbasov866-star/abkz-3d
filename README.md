@@ -32,3 +32,8 @@ https://doi.org/10.1093/nar/gkn613
 ## Space models
 
 The «Ғарыш 3D» tool loads NASA models directly from https://github.com/nasa/NASA-3D-Resources (not copied here).
+
+## baige/ — «Командалық бәйге» 3D алаңы
+
+Meshy community models, all **CC0**, simplified for the web:
+horse.glb (Saddled Chestnut Horse), camel.glb (Caravan of Rugs), rocket.glb (retro rocket), boat.glb (Red-Striped Toy Sailboat), moon.glb (Luna), well.glb (Old Stone Well), pier.glb (Tropical Timber Pier).
