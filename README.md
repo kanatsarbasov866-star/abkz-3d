@@ -41,7 +41,7 @@ horse.glb (Saddled Chestnut Horse), camel.glb (Caravan of Rugs), rocket.glb (ret
 ## lessons/ — «3D сабақ модельдері» құралы
 
 Платформа үшін Meshy AI-да (автордың ақылы жазылымымен) жасалған модельдер, веб үшін кішірейтілген (~40k үшбұрыш, 1024 px текстура):
-eye.glb (адамның көзі), flower.glb (гүлдің құрылысы), frog.glb (бақа), volcano.glb (жанартау кесіндісі), compass.glb (компас), yurt.glb (киіз үй), shanyrak.glb (шаңырақ), balbal.glb (балбал тас), saukele.glb (сәукеле). `*.webp` — тізімдегі алдын ала көрініс суреттері.
+eye.glb (адамның көзі), flower.glb (гүлдің құрылысы), frog.glb (бақа), volcano.glb (жанартау кесіндісі), compass.glb (компас), aral.glb (Арал теңізінің макеті), kobyz.glb (қобыз), yurt.glb (киіз үй), shanyrak.glb (шаңырақ), balbal.glb (балбал тас), saukele.glb (сәукеле). `*.webp` — тізімдегі алдын ала көрініс суреттері.
 
 ## snl/ — «Жылан мен баспалдақ» 3D тақтасы
 
