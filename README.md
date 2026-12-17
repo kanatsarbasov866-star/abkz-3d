@@ -37,3 +37,12 @@ The «Ғарыш 3D» tool loads NASA models directly from https://github.com/na
 
 Meshy community models, all **CC0**, simplified for the web:
 horse.glb (Saddled Chestnut Horse), camel.glb (Caravan of Rugs), rocket.glb (retro rocket), boat.glb (Red-Striped Toy Sailboat), moon.glb (Luna), well.glb (Old Stone Well), pier.glb (Tropical Timber Pier).
+
+## lessons/ — «3D сабақ модельдері» құралы
+
+Платформа үшін Meshy AI-да (автордың ақылы жазылымымен) жасалған модельдер, веб үшін кішірейтілген (~40k үшбұрыш, 1024 px текстура):
+eye.glb (адамның көзі), flower.glb (гүлдің құрылысы), volcano.glb (жанартау кесіндісі), yurt.glb (киіз үй), balbal.glb (балбал тас), saukele.glb (сәукеле). `*.webp` — тізімдегі алдын ала көрініс суреттері.
+
+## snl/ — «Жылан мен баспалдақ» 3D тақтасы
+
+Meshy AI-да жасалған: pawn.glb (фишка), trophy.glb (кубок), mascot.glb (оқу қалпақты жылан), dice.glb (ойын сүйегі).
